@@ -1,0 +1,14 @@
+C:\Users\Paty\source\repos\maratonaexercicio01\maratonaexercicio01\bin\Debug\net8.0\maratonaexercicio01.exe
+C:\Users\Paty\source\repos\maratonaexercicio01\maratonaexercicio01\bin\Debug\net8.0\maratonaexercicio01.deps.json
+C:\Users\Paty\source\repos\maratonaexercicio01\maratonaexercicio01\bin\Debug\net8.0\maratonaexercicio01.runtimeconfig.json
+C:\Users\Paty\source\repos\maratonaexercicio01\maratonaexercicio01\bin\Debug\net8.0\maratonaexercicio01.dll
+C:\Users\Paty\source\repos\maratonaexercicio01\maratonaexercicio01\bin\Debug\net8.0\maratonaexercicio01.pdb
+C:\Users\Paty\source\repos\maratonaexercicio01\maratonaexercicio01\obj\Debug\net8.0\maratonaexercicio01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Paty\source\repos\maratonaexercicio01\maratonaexercicio01\obj\Debug\net8.0\maratonaexercicio01.AssemblyInfoInputs.cache
+C:\Users\Paty\source\repos\maratonaexercicio01\maratonaexercicio01\obj\Debug\net8.0\maratonaexercicio01.AssemblyInfo.cs
+C:\Users\Paty\source\repos\maratonaexercicio01\maratonaexercicio01\obj\Debug\net8.0\maratonaexercicio01.csproj.CoreCompileInputs.cache
+C:\Users\Paty\source\repos\maratonaexercicio01\maratonaexercicio01\obj\Debug\net8.0\maratonaexercicio01.dll
+C:\Users\Paty\source\repos\maratonaexercicio01\maratonaexercicio01\obj\Debug\net8.0\refint\maratonaexercicio01.dll
+C:\Users\Paty\source\repos\maratonaexercicio01\maratonaexercicio01\obj\Debug\net8.0\maratonaexercicio01.pdb
+C:\Users\Paty\source\repos\maratonaexercicio01\maratonaexercicio01\obj\Debug\net8.0\maratonaexercicio01.genruntimeconfig.cache
+C:\Users\Paty\source\repos\maratonaexercicio01\maratonaexercicio01\obj\Debug\net8.0\ref\maratonaexercicio01.dll
